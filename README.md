@@ -5,7 +5,7 @@
 
 <h1>
   Hi, I'm Luís Filipe Moreira Novais
-  <img src="./assets/waving-hand.gif" width="35" alt="Waving hand"/>
+  <img src="./assets/Hi.gif" width="35" alt="Waving hand"/>
 </h1>
 
 ### FullStack Developer | Data Engineer
