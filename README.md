@@ -1,12 +1,7 @@
 
 <div align="center">
 
-<table border="0">
-<tr>
-<td width="180" align="center">
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tux.png" width="145" alt="Tux - Linux Mascot"/>
-</td>
-<td align="left">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tux.png" width="125" alt="Tux - Linux"/>
 
 # Hi, I'm Luís Filipe Moreira Novais 👋
 
@@ -16,26 +11,22 @@ Building reliable backends, data pipelines and automation systems.
 
 Python · Django · FastAPI · Java · SQL · Docker
 
-</td>
-</tr>
-</table>
-
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=F7B500&center=true&vCenter=true&width=650&lines=Backend+Development;Data+Engineering+%26+ETL;Python+%7C+Django+%7C+FastAPI;Workflow+%26+AI+Automation" alt="Typing SVG"/>
 
 <p>
 <a href="https://www.linkedin.com/in/luis-filipe-moreira-356427381">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:luisfilipemnovais@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 <a href="https://wa.me/5577999081860">
-<img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
 </a>
 </p>
 
-<img src="https://img.shields.io/github/followers/LuisF-08?label=Followers&style=flat-square&color=F7B500&labelColor=0D1117&logo=github"/>
-<img src="https://img.shields.io/github/stars/LuisF-08?label=Stars&style=flat-square&color=F7B500&labelColor=0D1117&logo=github"/>
+<img src="https://img.shields.io/github/followers/LuisF-08?label=Followers&style=flat-square&color=F7B500&labelColor=0D1117&logo=github" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/stars/LuisF-08?label=Stars&style=flat-square&color=F7B500&labelColor=0D1117&logo=github" alt="GitHub Stars"/>
 
 </div>
 
@@ -63,29 +54,29 @@ Currently focused on developing my engineering skills through practical projects
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" alt="Programming Languages"/>
 
 ### Backend & Frameworks
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,spring,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=django,fastapi,spring,nodejs&theme=dark" alt="Backend Technologies"/>
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=vue,nextjs,tailwind,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vue,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend Technologies"/>
 
 ### Databases & Cache
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="Databases"/>
 
 ### Data & Automation
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
 
 ### DevOps & Tools
 
-<img src="https://skillicons.dev/icons?i=docker,linux,aws,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,linux,aws,git,github,vscode&theme=dark" alt="DevOps and Tools"/>
 
 </div>
 
@@ -116,11 +107,11 @@ Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
 <br/>
 
 <a href="https://my-ecomerce-dk4n.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-F7B500?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-F7B500?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo"/>
 </a>
 
 <a href="https://github.com/LuisF-08/MyEcomerce">
-<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
@@ -145,7 +136,7 @@ Python · Pandas · NumPy · Matplotlib · Power BI · n8n
 <br/><br/>
 
 <a href="https://github.com/LuisF-08/Analise_Completa">
-<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
@@ -191,7 +182,7 @@ Python · Pandas · NumPy · Matplotlib · Power BI · n8n
 **Open to Internship and Junior Developer opportunities.**
 
 <a href="mailto:luisfilipemnovais@gmail.com">
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-F7B500?style=for-the-badge&logo=gmail&logoColor=black"/>
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-F7B500?style=for-the-badge&logo=gmail&logoColor=black" alt="Get in Touch"/>
 </a>
 
 <br/><br/>
