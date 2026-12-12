@@ -5,7 +5,7 @@
 
 # Hi, I'm Luís Filipe Moreira Novais 👋
 
-### Backend Developer | Data Engineer
+### FullStack Developer | Data Engineer
 
 Building reliable backends, data pipelines and automation systems.
 
@@ -86,25 +86,14 @@ Currently focused on developing my engineering skills through practical projects
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-### 🛒 MyEcomerce
+<h3>🛒 MyEcomerce</h3>
 
-**Full-Stack E-commerce Platform**
+<strong>Full-Stack E-commerce Platform</strong>
 
 A web application designed to help small businesses manage their online sales operations.
-
-- Storefront and dashboard.
-- Product and inventory management.
-- REST API integration.
-- Authentication and caching.
-- Containerized environment.
-
-**Stack:**
-
-Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
-
-<br/>
 
 <a href="https://my-ecomerce-dk4n.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE_DEMO-F7B500?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo"/>
@@ -114,7 +103,28 @@ Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
 <img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
+<br/><br/>
+
+<strong>Project Preview</strong>
+
+<img src="https://raw.githubusercontent.com/LuisF-08/MyEcomerce/main/assets/dashboard_ecomerce.png" width="100%" alt="MyEcomerce Dashboard"/>
+
+<img src="https://raw.githubusercontent.com/LuisF-08/MyEcomerce/main/assets/inicio_ecomerce.png" width="100%" alt="MyEcomerce Storefront"/>
+
+<strong>Key Features</strong>
+
+- Storefront and dashboard.
+- Product and inventory management.
+- REST API integration.
+- Authentication and caching.
+- Responsive interface.
+
+<strong>Tech Stack</strong>
+
+Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
+
 </td>
+
 <td width="50%" valign="top">
 
 ### 📊 Analise_Completa
