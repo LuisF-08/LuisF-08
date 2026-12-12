@@ -96,7 +96,7 @@ Currently focused on developing my engineering skills through practical projects
 
 A web application designed to help small businesses manage their online sales operations, combining a storefront with an administrative dashboard.
 
-<a href="https://my-ecomerce-dk4n.vercel.app/">
+<a href="https://my-ecomerce-dk4n4.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE_DEMO-F7B500?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo"/>
 </a>
 <a href="https://github.com/LuisF-08/MyEcomerce">
@@ -104,13 +104,11 @@ A web application designed to help small businesses manage their online sales op
 </a>
 
 <br/><br/>
-<br/><br/>
 
 **Storefront — Customer Experience**
 
 <img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/inicio_ecomerce.png" width="100%" alt="MyEcomerce Storefront"/>
 
-<br/>
 <br/>
 
 **Dashboard — Administrative Management**
@@ -135,31 +133,49 @@ Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
 
 <div align="center">
 
-### 📊 Analise_Completa
+### 🏫 Academic Room & Course Allocation System
 
-**Data Analysis & Automation**
+**Backend Development | Academic Management | Team Project**
 
-An end-to-end data analysis project focused on transforming raw data into useful insights.
+A web-based system developed collaboratively to assist educational institutions in managing the allocation of courses, professors, classrooms, and academic schedules.
 
-<a href="https://github.com/LuisF-08/Analise_Completa">
+<a href="https://github.com/LuisF-08/Sistema-para-auxiliar-na-aloca-o-de-disciplinas-e-salas">
 <img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
+
+<br/><br/>
+
+**Administrative Dashboard — Allocation Overview**
+
+<img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/sadas.png" width="100%" alt="Academic allocation system dashboard"/>
+
+<br/>
+
+**Academic Schedule — Weekly Timetable**
+
+<img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/gradehoraria.png" width="100%" alt="Academic weekly timetable"/>
 
 </div>
 
 **Key Features**
 
-- Data cleaning and transformation.
-- Exploratory data analysis.
-- Data visualization.
-- Data processing workflows.
-- Automation with n8n.
+- Academic management of courses, subjects, professors, and classes.
+- Classroom registration and capacity management.
+- Course and classroom allocation.
+- Schedule visualization and conflict monitoring.
+- Administrative dashboard with room occupancy indicators.
+- PDF report generation.
 
 **Tech Stack**
 
-Python · Pandas · NumPy · Matplotlib · Power BI · n8n
+Python · Django · Django REST Framework · PostgreSQL · ReportLab
+
+**Development Context**
+
+Developed as a team project during the Capacita CEPEDI program, focusing on backend development, database management, and academic process automation.
 
 ---
+
 
 
 ---
