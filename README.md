@@ -1,40 +1,59 @@
+
 <div align="center">
+
+<table border="0">
+<tr>
+<td width="180" align="center">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tux.png" width="145" alt="Tux - Linux Mascot"/>
+</td>
+<td align="left">
 
 # Hi, I'm Luís Filipe Moreira Novais 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=F7B500&center=true&width=750&lines=Data+Engineer+%7C+Backend+Developer;Python+%7C+Django+%7C+ETL+%7C+Automation;Turning+data+into+scalable+solutions" alt="Typing SVG" />
+### Backend Developer | Data Engineer
 
+Building reliable backends, data pipelines and automation systems.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/luis-filipe-moreira-356427381" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:luisfilipemnovais@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://wa.me/5577999081860" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
+Python · Django · FastAPI · Java · SQL · Docker
+
+</td>
+</tr>
+</table>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=F7B500&center=true&vCenter=true&width=650&lines=Backend+Development;Data+Engineering+%26+ETL;Python+%7C+Django+%7C+FastAPI;Workflow+%26+AI+Automation" alt="Typing SVG"/>
+
+<p>
+<a href="https://www.linkedin.com/in/luis-filipe-moreira-356427381">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:luisfilipemnovais@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://wa.me/5577999081860">
+<img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
 </p>
+
+<img src="https://img.shields.io/github/followers/LuisF-08?label=Followers&style=flat-square&color=F7B500&labelColor=0D1117&logo=github"/>
+<img src="https://img.shields.io/github/stars/LuisF-08?label=Stars&style=flat-square&color=F7B500&labelColor=0D1117&logo=github"/>
 
 </div>
 
 ---
 
-<div align="center">
+## 👨‍💻 About Me
 
-## 👤 About Me
+I'm an **Information Systems student at IFBA**, focused on backend development, data engineering and software architecture.
 
-<img src="https://img.shields.io/github/followers/LuisF-08?label=Followers&style=for-the-badge&color=F7B500&labelColor=0D1117&logo=github" />
-<img src="https://img.shields.io/github/stars/LuisF-08?style=for-the-badge&color=F7B500&labelColor=0D1117&logo=github" />
+I enjoy building practical solutions, designing REST APIs, processing data and automating workflows.
 
-> **Information Systems student at IFBA**, passionate about data infrastructure, efficient backends, and process automation.
+- 💻 **Backend:** Python, Django, FastAPI, Java and Spring Boot.
+- 📊 **Data Engineering:** SQL, ETL/ELT, data processing and analytics.
+- ⚙️ **Automation:** n8n, Python scripts and intelligent workflows.
+- 🗄️ **Databases:** PostgreSQL, MySQL, SQLite and MongoDB.
+- 🐳 **Infrastructure:** Docker, Linux and cloud technologies.
 
-💡 **Core Focus:** Data Pipelines, ETL/ELT, REST APIs & Distributed Systems  
-⚙️ **Engineering:** Clean Code, Scalable Architectures & Data Consistency  
-🚀 **Goal:** Transforming complex data into high-value business solutions
-
-</div>
+Currently focused on developing my engineering skills through practical projects and continuous learning.
 
 ---
 
@@ -42,85 +61,110 @@
 
 <div align="center">
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" height="30" /> |
-| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=django,fastapi,spring,nodejs&theme=dark" height="30" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=vue,nextjs,tailwind,bootstrap&theme=dark" height="30" /> |
-| **Databases & Cache** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb&theme=dark" height="30" /> |
-| **Data & Automation** | <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,aws&theme=dark" height="30" /> |
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" />
+
+### Backend & Frameworks
+
+<img src="https://skillicons.dev/icons?i=django,fastapi,spring,nodejs&theme=dark" />
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=vue,nextjs,tailwind,bootstrap&theme=dark" />
+
+### Databases & Cache
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
+
+### Data & Automation
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+
+### DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=docker,linux,aws,git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-<div align="center">
+## 🚀 Featured Projects
 
-## 📂 Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>📊 Analise_Completa</h3>
-      <p>Análise de dados ponta a ponta utilizando Machine Learning e automação de pipelines de dados.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-      </p>
-      <a href="https://github.com/LuisF-08/Analise_Completa">
-        <img src="https://img.shields.io/badge/Repository-F7B500?style=for-the-badge&logo=github&logoColor=black"/>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>🛒 MyEcomerce</h3>
-      <p>E-commerce completo com Vue.js/Tailwind e Backend construído em Django REST, PostgreSQL & Redis.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-         <img src="https://img.shields.io/badge/PostgreSQL-0F0F0F?style=flat-square&logo=postgresql&logoColor=white"/>
-      </p>
-      <a href="https://github.com/LuisF-08/MyEcomerce">
-        <img src="https://img.shields.io/badge/Repository-F7B500?style=for-the-badge&logo=github&logoColor=black"/>
-      </a>
-    </td>
-  </tr>
+### 🛒 MyEcomerce
+
+**Full-Stack E-commerce Platform**
+
+A web application designed to help small businesses manage their online sales operations.
+
+- Storefront and dashboard.
+- Product and inventory management.
+- REST API integration.
+- Authentication and caching.
+- Containerized environment.
+
+**Stack:**
+
+Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
+
+<br/>
+
+<a href="https://my-ecomerce-dk4n.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-F7B500?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+<a href="https://github.com/LuisF-08/MyEcomerce">
+<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Analise_Completa
+
+**Data Analysis & Automation**
+
+An end-to-end data analysis project focused on transforming raw data into useful insights.
+
+- Data cleaning and transformation.
+- Exploratory data analysis.
+- Data visualization.
+- Data processing workflows.
+- Automation with n8n.
+
+**Stack:**
+
+Python · Pandas · NumPy · Matplotlib · Power BI · n8n
+
+<br/><br/>
+
+<a href="https://github.com/LuisF-08/Analise_Completa">
+<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
 </table>
 
-</div>
-
 ---
+
+## 📈 GitHub Statistics
 
 <div align="center">
 
-## 📊 Activity Streak
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LuisF-08&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F7B500&icon_color=F7B500&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics"/>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LuisF-08&theme=dark&background=0D1117&ring=F7B500&fire=F7B500&currStreakNum=F7B500&sideNums=FFF&sideTitle=F7B500&dates=777&hide_border=true" alt="GitHub Streak" />
-</p>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=LuisF-08&theme=dark&hide_border=true&background=0D1117&ring=F7B500&fire=F7B500&currStreakLabel=F7B500" alt="GitHub Streak"/>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/F7B500/LuisF-08" alt="GitHub Contributions Chart" />
-</p>
+<br/><br/>
 
-</div>
-
----
-
-<div align="center">
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/top-langs.svg"
-    height="330"
-    alt="Most Used Languages"
-  />
-</p>
+<img width="95%" src="https://ghchart.rshah.org/F7B500/LuisF-08" alt="GitHub Contributions"/>
 
 </div>
 
@@ -128,12 +172,30 @@
 
 ## 🐍 Contribution Snake
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuisF-08/LuisF-08/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LuisF-08/LuisF-08/output/github-contribution-grid-snake.svg">
-    <img alt="snake animation" src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuisF-08/LuisF-08/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LuisF-08/LuisF-08/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
+
+**Open to Internship and Junior Developer opportunities.**
+
+<a href="mailto:luisfilipemnovais@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-F7B500?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<sub>Designed and maintained by Luís Filipe Moreira Novais · 2026</sub>
 
 </div>
