@@ -82,50 +82,53 @@ Currently focused on developing my engineering skills through practical projects
 
 ---
 
+
 ## 🚀 Featured Projects
 
-<table>
-<tr>
+<div align="center">
 
-<td width="50%" valign="top">
+### 🛒 MyEcomerce
 
-<h3>🛒 MyEcomerce</h3>
+**Full-Stack E-commerce Platform**
 
-<strong>Full-Stack E-commerce Platform</strong>
-
-A web application designed to help small businesses manage their online sales operations.
+A web application designed to help small businesses manage their online sales operations, combining a storefront with an administrative dashboard.
 
 <a href="https://my-ecomerce-dk4n.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE_DEMO-F7B500?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo"/>
 </a>
-
 <a href="https://github.com/LuisF-08/MyEcomerce">
 <img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 <br/><br/>
 
-<strong>Project Preview</strong>
+**Storefront — Customer Experience**
 
-<img src="https://raw.githubusercontent.com/LuisF-08/MyEcomerce/main/assets/dashboard_ecomerce.png" width="100%" alt="MyEcomerce Dashboard"/>
+<img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/inicio_ecomerce.png" width="100%" alt="MyEcomerce Storefront"/>
 
-<img src="https://raw.githubusercontent.com/LuisF-08/MyEcomerce/main/assets/inicio_ecomerce.png" width="100%" alt="MyEcomerce Storefront"/>
+<br/>
 
-<strong>Key Features</strong>
+**Dashboard — Administrative Management**
 
-- Storefront and dashboard.
+<img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/dashboard_ecomerce.png" width="100%" alt="MyEcomerce Dashboard"/>
+
+</div>
+
+**Key Features**
+
+- Online storefront and administrative dashboard.
 - Product and inventory management.
 - REST API integration.
 - Authentication and caching.
 - Responsive interface.
 
-<strong>Tech Stack</strong>
+**Tech Stack**
 
 Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
 
-</td>
+---
 
-<td width="50%" valign="top">
+<div align="center">
 
 ### 📊 Analise_Completa
 
@@ -133,25 +136,26 @@ Django REST · Vue.js 3 · TypeScript · PostgreSQL · Redis · Tailwind CSS
 
 An end-to-end data analysis project focused on transforming raw data into useful insights.
 
+<a href="https://github.com/LuisF-08/Analise_Completa">
+<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+</a>
+
+</div>
+
+**Key Features**
+
 - Data cleaning and transformation.
 - Exploratory data analysis.
 - Data visualization.
 - Data processing workflows.
 - Automation with n8n.
 
-**Stack:**
+**Tech Stack**
 
 Python · Pandas · NumPy · Matplotlib · Power BI · n8n
 
-<br/><br/>
+---
 
-<a href="https://github.com/LuisF-08/Analise_Completa">
-<img src="https://img.shields.io/badge/SOURCE_CODE-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
-</a>
-
-</td>
-</tr>
-</table>
 
 ---
 
