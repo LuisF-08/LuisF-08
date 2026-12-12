@@ -3,7 +3,10 @@
 
 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tux.png" width="125" alt="Tux - Linux"/>
 
-# Hi, I'm Luís Filipe Moreira Novais 👋
+<h1>
+  Hi, I'm Luís Filipe Moreira Novais
+  <img src="./assets/waving-hand.gif" width="35" alt="Waving hand"/>
+</h1>
 
 ### FullStack Developer | Data Engineer
 
@@ -101,11 +104,13 @@ A web application designed to help small businesses manage their online sales op
 </a>
 
 <br/><br/>
+<br/><br/>
 
 **Storefront — Customer Experience**
 
 <img src="https://raw.githubusercontent.com/LuisF-08/LuisF-08/main/assets/inicio_ecomerce.png" width="100%" alt="MyEcomerce Storefront"/>
 
+<br/>
 <br/>
 
 **Dashboard — Administrative Management**
